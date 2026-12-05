@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-05T09:34:00.506Z",
+  "generatedAt": "2026-12-05T18:17:42.231Z",
   "source": "storefront-api",
   "store": {
     "name": "ري سبورت",
@@ -54983,15 +54983,68 @@
         }
       ],
       "images": [
-        "https://cdn.salla.sa/jZjwre/14e0c06f-5b4c-4e72-aaae-4d406e26ba4d-500x375-QdwqrXmngkrDCcwvh3sN1Walgb4BjJ7khiw44D6w.jpg"
+        "https://cdn.salla.sa/jZjwre/7902c83c-8fdf-4fcb-aa75-fdcf19533b7d-1000x750-QdwqrXmngkrDCcwvh3sN1Walgb4BjJ7khiw44D6w.jpg",
+        "https://cdn.salla.sa/jZjwre/a5be455c-5734-4057-b876-4b4d83bf1bc1-1000x750-budbOoU16pRJL95kDUszgMQ0XBuolJApyPOqNm2r.jpg"
       ],
       "optionNames": {
-        "size": null,
-        "color": null
+        "size": "المقاس",
+        "color": "اللون"
       },
-      "sizes": [],
-      "colors": [],
-      "options": [],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "أسود × أخضر فاتح",
+        "كحلي"
+      ],
+      "options": [
+        {
+          "id": "1415451392",
+          "name": "اللون",
+          "required": true,
+          "values": [
+            {
+              "id": "586768470",
+              "name": "أسود × أخضر فاتح",
+              "out": false,
+              "img": "https://cdn.salla.sa/jZjwre/14e0c06f-5b4c-4e72-aaae-4d406e26ba4d-500x375-QdwqrXmngkrDCcwvh3sN1Walgb4BjJ7khiw44D6w.jpg"
+            },
+            {
+              "id": "2093453143",
+              "name": "كحلي",
+              "out": false,
+              "img": "https://cdn.salla.sa/jZjwre/11cf860e-72a7-47d6-b057-3b4ca9b32319-500x375-budbOoU16pRJL95kDUszgMQ0XBuolJApyPOqNm2r.jpg"
+            }
+          ]
+        },
+        {
+          "id": "641413633",
+          "name": "المقاس",
+          "required": true,
+          "values": [
+            {
+              "id": "1319939664",
+              "name": "S",
+              "out": false,
+              "img": null
+            },
+            {
+              "id": "411684177",
+              "name": "M",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1784081490",
+              "name": "L",
+              "out": true,
+              "img": null
+            }
+          ]
+        }
+      ],
       "model": null,
       "origin": "JP",
       "status": "live",
