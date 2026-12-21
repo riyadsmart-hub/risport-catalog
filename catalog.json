@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-05T18:17:42.231Z",
+  "generatedAt": "2026-12-21T19:14:49.114Z",
   "source": "storefront-api",
   "store": {
     "name": "ري سبورت",
@@ -2106,7 +2106,7 @@
             {
               "id": "2135270641",
               "name": "25.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -2118,25 +2118,25 @@
             {
               "id": "454025971",
               "name": "26.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1960051196",
               "name": "27.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1186013437",
               "name": "27.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "278810622",
               "name": "28.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -2399,7 +2399,7 @@
             {
               "id": "696404315",
               "name": "أحمر × أسود × أبيض",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/8494c81a-a042-4b8f-8f31-6aa825fddb7b-500x375-W68iRtfMujRbojbeElkw4vPJ1S7xET4TTuxencDP.jpg"
             }
           ]
@@ -3364,7 +3364,7 @@
             {
               "id": "344892370",
               "name": "24.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -3660,13 +3660,13 @@
             {
               "id": "1889577060",
               "name": "25.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1116583781",
               "name": "26.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -3678,7 +3678,7 @@
             {
               "id": "1849161063",
               "name": "27.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -4273,7 +4273,7 @@
             {
               "id": "685473103",
               "name": "26.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -6483,7 +6483,7 @@
             {
               "id": "49205879",
               "name": "41.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -6871,7 +6871,7 @@
             {
               "id": "1085033236",
               "name": "37",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -6901,7 +6901,7 @@
             {
               "id": "1709626897",
               "name": "40.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -6913,7 +6913,7 @@
             {
               "id": "2096018037",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -9754,7 +9754,7 @@
             {
               "id": "116481405",
               "name": "39.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -10255,7 +10255,7 @@
             {
               "id": "473947196",
               "name": "39.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -10712,13 +10712,13 @@
             {
               "id": "1846552963",
               "name": "39",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1006454924",
               "name": "39.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -13088,13 +13088,13 @@
             {
               "id": "1633965179",
               "name": "41.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "859927364",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -13557,7 +13557,7 @@
             {
               "id": "1074709088",
               "name": "38",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -14387,7 +14387,7 @@
             {
               "id": "1812933805",
               "name": "38",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -14453,7 +14453,7 @@
             {
               "id": "1704954280",
               "name": "46.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -14465,13 +14465,13 @@
             {
               "id": "21084074",
               "name": "48",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1395578539",
               "name": "49",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -15823,25 +15823,25 @@
             {
               "id": "456821304",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1963436345",
               "name": "42.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1189922874",
               "name": "43.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "281663291",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -15859,31 +15859,31 @@
             {
               "id": "1005427288",
               "name": "46.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "365607257",
               "name": "47",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1738004570",
               "name": "48",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "830269275",
               "name": "49",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "56165796",
               "name": "50.5",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -16789,7 +16789,7 @@
             {
               "id": "1852819200",
               "name": "41.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -16801,19 +16801,19 @@
             {
               "id": "168887554",
               "name": "42.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1744708611",
               "name": "43.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1099583410",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -17239,7 +17239,7 @@
             {
               "id": "1697629669",
               "name": "بابلجم × أسود",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/fd62c150-4d64-4222-a4bc-deb29bd513d0-500x500-6Y8QOlKrPfnrN1M2oKOTL6mHG0ZL4Te9LBrhsWUv.jpg"
             },
             {
@@ -17294,7 +17294,7 @@
             {
               "id": "1324006265",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -17856,25 +17856,25 @@
             {
               "id": "588645372",
               "name": "43.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "2096308989",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1322795518",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "413491455",
               "name": "46",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -21131,19 +21131,19 @@
             {
               "id": "1745252709",
               "name": "26.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1173131366",
               "name": "27.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "399097703",
               "name": "27.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -23230,7 +23230,7 @@
             {
               "id": "1399493883",
               "name": "25.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -30651,13 +30651,13 @@
             {
               "id": "459807028",
               "name": "46",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1966422069",
               "name": "47",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -32258,7 +32258,7 @@
             {
               "id": "1796111373",
               "name": "أبيض × ذهبي (50)",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/fb87a2ef-e123-484c-87e8-9c984327bbe1-500x375-UVCEuBAJqUL6k2ziFQYjTrVeFEal6vAUgAOv899c.jpg"
             }
           ]
@@ -32271,7 +32271,7 @@
             {
               "id": "69083197",
               "name": "37",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -32585,7 +32585,7 @@
             {
               "id": "1288887797",
               "name": "متعدّد الألوان (007)",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/25b3301f-f2b2-4860-94c2-f5c18536212a-500x500-MDkRV7bTHGncKYL2DBwKzbnDdOcb4MQYHv2jPyLQ.png"
             },
             {
@@ -33064,7 +33064,7 @@
             {
               "id": "1482337127",
               "name": "متعدّد الألوان (100)",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/6c6d8f42-926b-4ec4-9522-7f7ca57557aa-500x500-8jNcSXLh8bmVHYAVdDwRxhmfZekwKrfpO0vMfg0p.png"
             },
             {
@@ -33083,7 +33083,7 @@
             {
               "id": "67955041",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -33295,7 +33295,7 @@
             {
               "id": "2101618977",
               "name": "39",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -33337,7 +33337,7 @@
             {
               "id": "843117096",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -33349,13 +33349,13 @@
             {
               "id": "1577725994",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "735534891",
               "name": "47.5",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -33533,7 +33533,7 @@
             {
               "id": "589360613",
               "name": "متعدّد الألوان (006)",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/4d9e1bf1-8f5d-4cb6-85f6-4dd60c123df4-500x500-Izs5BReGq4BiVktNJDMFvSqotBgvJGJ7aRzLdBL7.png"
             },
             {
@@ -33564,13 +33564,13 @@
             {
               "id": "1788635617",
               "name": "39",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1148881122",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -33857,7 +33857,7 @@
             {
               "id": "870080657",
               "name": "هوت بانش × أخضر (603)",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/93431200-7d9a-4bf3-a184-225a86d635ab-500x375-iASh2qvKSXvyQ9wXz1SURFdJlQ233BS4fROMFv5A.jpg"
             },
             {
@@ -34242,7 +34242,7 @@
             {
               "id": "1385829536",
               "name": "41",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -34260,7 +34260,7 @@
             {
               "id": "1210675619",
               "name": "43",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -35308,7 +35308,7 @@
             {
               "id": "1201766588",
               "name": "44.5",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -35566,7 +35566,7 @@
             {
               "id": "147646291",
               "name": "40.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -35608,7 +35608,7 @@
             {
               "id": "1237893210",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -36018,7 +36018,7 @@
             {
               "id": "2106799724",
               "name": "36",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -36285,7 +36285,7 @@
             {
               "id": "154617782",
               "name": "أسود × رمادي حديدي",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/42e259f2-bc3f-4850-ab5a-174198e49b6e-500x500-YsvJ4DWrnRI3NWfuPVek4WBMdwrPRokvmOu5ZCrc.png"
             },
             {
@@ -36316,7 +36316,7 @@
             {
               "id": "113747121",
               "name": "36",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -36358,7 +36358,7 @@
             {
               "id": "1203998136",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -36376,7 +36376,7 @@
             {
               "id": "1028844219",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -37078,7 +37078,7 @@
             {
               "id": "773205572",
               "name": "متعدّد الألوان (300)",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/cc06c750-c488-4f2f-bf32-b1c630c2e731-500x500-60bEdF6HEF4bei1wjaxmC9lkHwguwvoKk19s3rwO.png"
             },
             {
@@ -37103,7 +37103,7 @@
             {
               "id": "665226055",
               "name": "36.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -37133,13 +37133,13 @@
             {
               "id": "956241484",
               "name": "41",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "180630861",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -37169,7 +37169,7 @@
             {
               "id": "740216906",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -37695,7 +37695,7 @@
             {
               "id": "689964759",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -37719,7 +37719,7 @@
             {
               "id": "1889370835",
               "name": "47.5",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -37975,7 +37975,7 @@
             {
               "id": "1026616767",
               "name": "38.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -38029,7 +38029,7 @@
             {
               "id": "434566272",
               "name": "44.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -38041,7 +38041,7 @@
             {
               "id": "1168650882",
               "name": "46",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -38840,13 +38840,13 @@
             {
               "id": "929190213",
               "name": "29.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "21983302",
               "name": "30.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -39103,7 +39103,7 @@
             {
               "id": "633304161",
               "name": "38.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -39115,37 +39115,37 @@
             {
               "id": "1096987235",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "323998060",
               "name": "40.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1830088813",
               "name": "41",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1055989614",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "148782703",
               "name": "42.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1522228584",
               "name": "43",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -39435,7 +39435,7 @@
             {
               "id": "1374996121",
               "name": "39",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -40169,329 +40169,6 @@
       }
     },
     {
-      "id": "1690023239",
-      "sallaId": "1690023239",
-      "sku": "RSP-NIKE-FREAK8",
-      "name": "حذاء نايكي جيانيس فريك 8 لكرة السلة",
-      "brand": "نايكي",
-      "category": "shoes",
-      "sport": "كرة السلة",
-      "tags": [
-        "تسوّق حسب الرياضة",
-        "الأحذية",
-        "أحذية كرة سلة"
-      ],
-      "price": 669,
-      "compareAt": null,
-      "tagline": null,
-      "subtitle": "توقيع يانيس — نعل ReactX",
-      "description": "الجيل الثامن من توقيع يانيس أنتيتوكونمبو — مبنيّ للاعبي القوة والاختراق. نعل أوسط من رغوة ReactX فائقة الارتداد، مع نمط تماسك خاصّ بموديل يانيس . ونعل خارجي مطاطي عالي المتانة يمنح تماسكاً ممتازاً على الملاعب الخارجية . جميع الألوان والمقاسات المعروضة أصلية ومستوردة من المصدر. ⏱️ يُجلب من المصدر بطلبك — مدّة التوريد والتسليم من أسبوعين إلى أربعة أسابيع. نُخطرك بحالة طلبك أولاً بأول، وإن تعذّر توفير مقاسك يُردّ المبلغ كاملاً.",
-      "desc": [
-        {
-          "t": "p",
-          "s": [
-            "الجيل الثامن من توقيع ",
-            {
-              "b": "يانيس أنتيتوكونمبو"
-            },
-            " — مبنيّ للاعبي القوة والاختراق."
-          ]
-        },
-        {
-          "t": "p",
-          "s": [
-            "نعل أوسط من رغوة ",
-            {
-              "b": "ReactX"
-            },
-            " فائقة الارتداد، مع ",
-            {
-              "b": "نمط تماسك خاصّ بموديل يانيس"
-            },
-            ". ونعل خارجي مطاطي عالي المتانة يمنح تماسكاً ممتازاً على ",
-            {
-              "b": "الملاعب الخارجية"
-            },
-            "."
-          ]
-        },
-        {
-          "t": "p",
-          "s": [
-            "جميع الألوان والمقاسات المعروضة أصلية ومستوردة من المصدر."
-          ]
-        },
-        {
-          "t": "p",
-          "s": [
-            "⏱️ ",
-            {
-              "b": "يُجلب من المصدر بطلبك"
-            },
-            " — مدّة التوريد والتسليم من أسبوعين إلى أربعة أسابيع. نُخطرك بحالة طلبك أولاً بأول، وإن تعذّر توفير مقاسك يُردّ المبلغ كاملاً."
-          ]
-        }
-      ],
-      "images": [
-        "https://cdn.salla.sa/jZjwre/4e94364c-451d-4fba-9f4a-dcdbd91cd802-1000x1000-L7E5oM9LlKHm22kHpNubeMg6nOHtbFWeeDd2EtKv.png",
-        "https://cdn.salla.sa/jZjwre/6bd94304-02e3-405f-a5df-157f4f0a66fd-1000x1000-BKuzruXqK0bZY3ww6d7kb9utr6GUCfXtHjOVRPBW.jpg",
-        "https://cdn.salla.sa/jZjwre/ec629f05-a8ec-46d0-a341-e3eb8c26eb13-1000x1000-5PLD6mShlpBKmLDjL4jwBxXtGmWphDWaQDr2f1nd.jpg",
-        "https://cdn.salla.sa/jZjwre/5caa54e0-7623-4f7c-8908-6c3b1c6000e1-1000x1000-uPVTcHmiuiLY3ODTpSA2esQJrAjq2bbkgh2lyfpW.jpg",
-        "https://cdn.salla.sa/jZjwre/758af380-18d3-4ae1-9d0a-e7ede01554f2-1000x1000-jNJIaKRgKs2dj2lwgBSz6YdC6ahHmnqGnO6rUAUc.jpg"
-      ],
-      "optionNames": {
-        "size": "المقاس",
-        "color": "اللون"
-      },
-      "sizes": [
-        "35.5",
-        "36",
-        "36.5",
-        "37.5",
-        "38",
-        "38.5",
-        "39",
-        "40",
-        "40.5",
-        "41",
-        "42",
-        "42.5",
-        "43",
-        "44",
-        "44.5",
-        "45",
-        "46",
-        "47.5"
-      ],
-      "colors": [
-        "أبيض × رمادي فاتح"
-      ],
-      "options": [
-        {
-          "id": "686890958",
-          "name": "اللون",
-          "required": true,
-          "values": [
-            {
-              "id": "1413749579",
-              "name": "أبيض × رمادي فاتح",
-              "out": false,
-              "img": "https://cdn.salla.sa/jZjwre/eac70a04-3dde-4f26-b114-581390b09206-500x500-L7E5oM9LlKHm22kHpNubeMg6nOHtbFWeeDd2EtKv.png"
-            }
-          ]
-        },
-        {
-          "id": "1886297034",
-          "name": "المقاس",
-          "required": true,
-          "values": [
-            {
-              "id": "1911950171",
-              "name": "35.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1137912228",
-              "name": "36",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "498616485",
-              "name": "36.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1871009702",
-              "name": "37.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "962754215",
-              "name": "38",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "189306272",
-              "name": "38.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1695921313",
-              "name": "39",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "921883554",
-              "name": "40",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "14676643",
-              "name": "40.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1386484140",
-              "name": "41",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "746664109",
-              "name": "42",
-              "out": false,
-              "img": null
-            },
-            {
-              "id": "2121162670",
-              "name": "42.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1212907183",
-              "name": "43",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "437362088",
-              "name": "44",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "2013183145",
-              "name": "44.5",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1104927658",
-              "name": "45",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "329317035",
-              "name": "46",
-              "out": true,
-              "img": null
-            },
-            {
-              "id": "1837963700",
-              "name": "47.5",
-              "out": true,
-              "img": null
-            }
-          ]
-        }
-      ],
-      "model": null,
-      "origin": "JP",
-      "status": "live",
-      "url": "https://risport-sa.com/ar/x/p1690023239",
-      "en": {
-        "name": "Nike Giannis Freak 8 Basketball Shoes",
-        "brand": "Nike",
-        "sport": "Basketball",
-        "tagline": null,
-        "subtitle": "Giannis signature — ReactX",
-        "description": "The eighth generation of the Giannis Antetokounmpo signature line — built for powerful, downhill drivers. A ReactX midsole delivers exceptional energy return, paired with a traction pattern designed specifically for the Giannis model . The durable rubber outsole grips well on outdoor courts . All colours and sizes shown are 100% authentic and imported from source. ⏱️ Sourced to order — delivery takes two to four weeks. We keep you updated on your order, and if your size cannot be secured you get a full refund.",
-        "desc": [
-          {
-            "t": "p",
-            "s": [
-              "The eighth generation of the ",
-              {
-                "b": "Giannis Antetokounmpo"
-              },
-              " signature line — built for powerful, downhill drivers."
-            ]
-          },
-          {
-            "t": "p",
-            "s": [
-              "A ",
-              {
-                "b": "ReactX"
-              },
-              " midsole delivers exceptional energy return, paired with a ",
-              {
-                "b": "traction pattern designed specifically for the Giannis model"
-              },
-              ". The durable rubber outsole grips well on ",
-              {
-                "b": "outdoor courts"
-              },
-              "."
-            ]
-          },
-          {
-            "t": "p",
-            "s": [
-              "All colours and sizes shown are 100% authentic and imported from source."
-            ]
-          },
-          {
-            "t": "p",
-            "s": [
-              "⏱️ ",
-              {
-                "b": "Sourced to order"
-              },
-              " — delivery takes two to four weeks. We keep you updated on your order, and if your size cannot be secured you get a full refund."
-            ]
-          }
-        ],
-        "tags": [
-          "Shop by Sport",
-          "Shoes",
-          "Basketball Shoes"
-        ],
-        "options": {
-          "686890958": {
-            "name": "Colour",
-            "values": {
-              "1413749579": "White / Light Grey"
-            }
-          },
-          "1886297034": {
-            "name": "Size",
-            "values": {
-              "14676643": "40.5",
-              "189306272": "38.5",
-              "329317035": "46",
-              "437362088": "44",
-              "498616485": "36.5",
-              "746664109": "42",
-              "921883554": "40",
-              "962754215": "38",
-              "1104927658": "45",
-              "1137912228": "36",
-              "1212907183": "43",
-              "1386484140": "41",
-              "1695921313": "39",
-              "1837963700": "47.5",
-              "1871009702": "37.5",
-              "1911950171": "35.5",
-              "2013183145": "44.5",
-              "2121162670": "42.5"
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "251926245",
       "sallaId": "251926245",
       "sku": "RSP-NIKE-JA4",
@@ -40969,19 +40646,19 @@
             {
               "id": "1413094991",
               "name": "41",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "638008648",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1944869961",
               "name": "42.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -40999,7 +40676,7 @@
             {
               "id": "1769781588",
               "name": "44.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -41279,7 +40956,7 @@
             {
               "id": "2056526729",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -41321,7 +40998,7 @@
             {
               "id": "999351440",
               "name": "44.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -41567,7 +41244,7 @@
             {
               "id": "1869157262",
               "name": "38",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -41621,7 +41298,7 @@
             {
               "id": "1210006167",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -41881,13 +41558,13 @@
             {
               "id": "247914621",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1487081342",
               "name": "42.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -41905,13 +41582,13 @@
             {
               "id": "1446145145",
               "name": "44.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "538479482",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -42677,7 +42354,7 @@
             {
               "id": "366357976",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -42931,13 +42608,13 @@
             {
               "id": "1773768443",
               "name": "41",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "998682052",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -42949,7 +42626,7 @@
             {
               "id": "1732832198",
               "name": "43",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -42967,13 +42644,13 @@
             {
               "id": "1558137025",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "782522306",
               "name": "45.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -43381,37 +43058,37 @@
             {
               "id": "1025939171",
               "name": "41",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "251901420",
               "name": "42",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1491653869",
               "name": "42.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "716567534",
               "name": "43",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "76681967",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1451176424",
               "name": "44.5",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -43929,7 +43606,7 @@
             {
               "id": "580176678",
               "name": "45",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -48792,7 +48469,7 @@
             {
               "id": "306253017",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -48828,13 +48505,13 @@
             {
               "id": "23115303",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1397609760",
               "name": "44⅔",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -49647,7 +49324,7 @@
             {
               "id": "719281806",
               "name": "كحلي × أزرق",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/5a93849e-ea63-4394-93cb-ed6622739b7a-500x500-COjAVZYbRtHYVOClleEoWcEO03uCAgOhdiAc7ZpO.jpg"
             },
             {
@@ -49666,13 +49343,13 @@
             {
               "id": "1451400328",
               "name": "40",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "544193417",
               "name": "40⅔",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -49702,19 +49379,19 @@
             {
               "id": "1168131734",
               "name": "44",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "395142551",
               "name": "44⅔",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1634436240",
               "name": "45⅓",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -50528,13 +50205,13 @@
             {
               "id": "1567677807",
               "name": "44⅔",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "794688616",
               "name": "45⅓",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -55033,13 +54710,13 @@
             {
               "id": "411684177",
               "name": "M",
-              "out": true,
+              "out": false,
               "img": null
             },
             {
               "id": "1784081490",
               "name": "L",
-              "out": true,
+              "out": false,
               "img": null
             }
           ]
@@ -57984,7 +57661,7 @@
             {
               "id": "217723127",
               "name": "كحلي داكن",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/ac8860ce-0d53-4d70-b591-5fe722109d94-500x375-DQGyFIl3PAqkNEaAr2WdYzq9tOXSieRWyq0A16qh.png"
             }
           ]
@@ -58003,7 +57680,7 @@
             {
               "id": "781459655",
               "name": "M",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -58753,7 +58430,7 @@
             {
               "id": "792799421",
               "name": "3XL",
-              "out": true,
+              "out": false,
               "img": null
             },
             {
@@ -60844,6 +60521,329 @@
             "name": "Colour",
             "values": {
               "1583961335": "Black Knight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "1690023239",
+      "sallaId": "1690023239",
+      "sku": "RSP-NIKE-FREAK8",
+      "name": "حذاء نايكي جيانيس فريك 8 لكرة السلة",
+      "brand": "نايكي",
+      "category": "shoes",
+      "sport": "كرة السلة",
+      "tags": [
+        "تسوّق حسب الرياضة",
+        "الأحذية",
+        "أحذية كرة سلة"
+      ],
+      "price": 669,
+      "compareAt": null,
+      "tagline": null,
+      "subtitle": "توقيع يانيس — نعل ReactX",
+      "description": "الجيل الثامن من توقيع يانيس أنتيتوكونمبو — مبنيّ للاعبي القوة والاختراق. نعل أوسط من رغوة ReactX فائقة الارتداد، مع نمط تماسك خاصّ بموديل يانيس . ونعل خارجي مطاطي عالي المتانة يمنح تماسكاً ممتازاً على الملاعب الخارجية . جميع الألوان والمقاسات المعروضة أصلية ومستوردة من المصدر. ⏱️ يُجلب من المصدر بطلبك — مدّة التوريد والتسليم من أسبوعين إلى أربعة أسابيع. نُخطرك بحالة طلبك أولاً بأول، وإن تعذّر توفير مقاسك يُردّ المبلغ كاملاً.",
+      "desc": [
+        {
+          "t": "p",
+          "s": [
+            "الجيل الثامن من توقيع ",
+            {
+              "b": "يانيس أنتيتوكونمبو"
+            },
+            " — مبنيّ للاعبي القوة والاختراق."
+          ]
+        },
+        {
+          "t": "p",
+          "s": [
+            "نعل أوسط من رغوة ",
+            {
+              "b": "ReactX"
+            },
+            " فائقة الارتداد، مع ",
+            {
+              "b": "نمط تماسك خاصّ بموديل يانيس"
+            },
+            ". ونعل خارجي مطاطي عالي المتانة يمنح تماسكاً ممتازاً على ",
+            {
+              "b": "الملاعب الخارجية"
+            },
+            "."
+          ]
+        },
+        {
+          "t": "p",
+          "s": [
+            "جميع الألوان والمقاسات المعروضة أصلية ومستوردة من المصدر."
+          ]
+        },
+        {
+          "t": "p",
+          "s": [
+            "⏱️ ",
+            {
+              "b": "يُجلب من المصدر بطلبك"
+            },
+            " — مدّة التوريد والتسليم من أسبوعين إلى أربعة أسابيع. نُخطرك بحالة طلبك أولاً بأول، وإن تعذّر توفير مقاسك يُردّ المبلغ كاملاً."
+          ]
+        }
+      ],
+      "images": [
+        "https://cdn.salla.sa/jZjwre/4e94364c-451d-4fba-9f4a-dcdbd91cd802-1000x1000-L7E5oM9LlKHm22kHpNubeMg6nOHtbFWeeDd2EtKv.png",
+        "https://cdn.salla.sa/jZjwre/6bd94304-02e3-405f-a5df-157f4f0a66fd-1000x1000-BKuzruXqK0bZY3ww6d7kb9utr6GUCfXtHjOVRPBW.jpg",
+        "https://cdn.salla.sa/jZjwre/ec629f05-a8ec-46d0-a341-e3eb8c26eb13-1000x1000-5PLD6mShlpBKmLDjL4jwBxXtGmWphDWaQDr2f1nd.jpg",
+        "https://cdn.salla.sa/jZjwre/5caa54e0-7623-4f7c-8908-6c3b1c6000e1-1000x1000-uPVTcHmiuiLY3ODTpSA2esQJrAjq2bbkgh2lyfpW.jpg",
+        "https://cdn.salla.sa/jZjwre/758af380-18d3-4ae1-9d0a-e7ede01554f2-1000x1000-jNJIaKRgKs2dj2lwgBSz6YdC6ahHmnqGnO6rUAUc.jpg"
+      ],
+      "optionNames": {
+        "size": "المقاس",
+        "color": "اللون"
+      },
+      "sizes": [
+        "35.5",
+        "36",
+        "36.5",
+        "37.5",
+        "38",
+        "38.5",
+        "39",
+        "40",
+        "40.5",
+        "41",
+        "42",
+        "42.5",
+        "43",
+        "44",
+        "44.5",
+        "45",
+        "46",
+        "47.5"
+      ],
+      "colors": [
+        "أبيض × رمادي فاتح"
+      ],
+      "options": [
+        {
+          "id": "686890958",
+          "name": "اللون",
+          "required": true,
+          "values": [
+            {
+              "id": "1413749579",
+              "name": "أبيض × رمادي فاتح",
+              "out": true,
+              "img": "https://cdn.salla.sa/jZjwre/eac70a04-3dde-4f26-b114-581390b09206-500x500-L7E5oM9LlKHm22kHpNubeMg6nOHtbFWeeDd2EtKv.png"
+            }
+          ]
+        },
+        {
+          "id": "1886297034",
+          "name": "المقاس",
+          "required": true,
+          "values": [
+            {
+              "id": "1911950171",
+              "name": "35.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1137912228",
+              "name": "36",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "498616485",
+              "name": "36.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1871009702",
+              "name": "37.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "962754215",
+              "name": "38",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "189306272",
+              "name": "38.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1695921313",
+              "name": "39",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "921883554",
+              "name": "40",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "14676643",
+              "name": "40.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1386484140",
+              "name": "41",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "746664109",
+              "name": "42",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "2121162670",
+              "name": "42.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1212907183",
+              "name": "43",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "437362088",
+              "name": "44",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "2013183145",
+              "name": "44.5",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1104927658",
+              "name": "45",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "329317035",
+              "name": "46",
+              "out": true,
+              "img": null
+            },
+            {
+              "id": "1837963700",
+              "name": "47.5",
+              "out": true,
+              "img": null
+            }
+          ]
+        }
+      ],
+      "model": null,
+      "origin": "JP",
+      "status": "out",
+      "url": "https://risport-sa.com/ar/x/p1690023239",
+      "en": {
+        "name": "Nike Giannis Freak 8 Basketball Shoes",
+        "brand": "Nike",
+        "sport": "Basketball",
+        "tagline": null,
+        "subtitle": "Giannis signature — ReactX",
+        "description": "The eighth generation of the Giannis Antetokounmpo signature line — built for powerful, downhill drivers. A ReactX midsole delivers exceptional energy return, paired with a traction pattern designed specifically for the Giannis model . The durable rubber outsole grips well on outdoor courts . All colours and sizes shown are 100% authentic and imported from source. ⏱️ Sourced to order — delivery takes two to four weeks. We keep you updated on your order, and if your size cannot be secured you get a full refund.",
+        "desc": [
+          {
+            "t": "p",
+            "s": [
+              "The eighth generation of the ",
+              {
+                "b": "Giannis Antetokounmpo"
+              },
+              " signature line — built for powerful, downhill drivers."
+            ]
+          },
+          {
+            "t": "p",
+            "s": [
+              "A ",
+              {
+                "b": "ReactX"
+              },
+              " midsole delivers exceptional energy return, paired with a ",
+              {
+                "b": "traction pattern designed specifically for the Giannis model"
+              },
+              ". The durable rubber outsole grips well on ",
+              {
+                "b": "outdoor courts"
+              },
+              "."
+            ]
+          },
+          {
+            "t": "p",
+            "s": [
+              "All colours and sizes shown are 100% authentic and imported from source."
+            ]
+          },
+          {
+            "t": "p",
+            "s": [
+              "⏱️ ",
+              {
+                "b": "Sourced to order"
+              },
+              " — delivery takes two to four weeks. We keep you updated on your order, and if your size cannot be secured you get a full refund."
+            ]
+          }
+        ],
+        "tags": [
+          "Shop by Sport",
+          "Shoes",
+          "Basketball Shoes"
+        ],
+        "options": {
+          "686890958": {
+            "name": "Colour",
+            "values": {
+              "1413749579": "White / Light Grey"
+            }
+          },
+          "1886297034": {
+            "name": "Size",
+            "values": {
+              "14676643": "40.5",
+              "189306272": "38.5",
+              "329317035": "46",
+              "437362088": "44",
+              "498616485": "36.5",
+              "746664109": "42",
+              "921883554": "40",
+              "962754215": "38",
+              "1104927658": "45",
+              "1137912228": "36",
+              "1212907183": "43",
+              "1386484140": "41",
+              "1695921313": "39",
+              "1837963700": "47.5",
+              "1871009702": "37.5",
+              "1911950171": "35.5",
+              "2013183145": "44.5",
+              "2121162670": "42.5"
             }
           }
         }
