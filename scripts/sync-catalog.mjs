@@ -172,13 +172,17 @@ const unescapeAttr = (s) =>
  * `details` من الـAPI يعطي صورة واحدة بعرض ٥٠٠ فقط، والمعرض داخل
  * `<salla-slider id="details-slider-{id}">` في الصفحة.
  */
+const pageError = new Map();                      // id → آخر سبب فشل لصفحته (للسجلّ)
 async function fetchProductPage(productId, lang = 'ar') {
   try {
     let html = null;
     for (let i = 0; i < 3 && html === null; i++) {
       const r = await fetchT(`${SITE}/${lang}/x/p${productId}`).catch(() => null);
       if (r?.ok) html = await r.text();
-      else await sleep(800 * 2 ** i);
+      else {
+        pageError.set(productId, r ? `HTTP ${r.status}` : 'مهلة/شبكة');
+        await sleep(800 * 2 ** i);
+      }
     }
     // فشلٌ ≠ «لا خيارات». إرجاع [] هنا يجعل المنتج بلا مقاسات فيُرفض عند الدفع.
     if (html === null) return null;
@@ -330,7 +334,8 @@ async function main() {
 
   const products = [];
   const brandEnMap = new Map();                  // الماركة بالعربية → بالإنجليزية
-  let done = 0, carried = 0;
+  let done = 0, slowRetries = 0;
+  const carried = [];
   const services = [];
   for (const [id, { p, cats: cnames }] of found) {
     // «طلب حذاء او مقاس خاص» خدمة لا منتج (قرار المالك 2026-09-02): التطبيق
@@ -342,7 +347,14 @@ async function main() {
     const isOut = p.is_available === false;
 
     const det = (await getJson(`${API}/products/${id}/details`))?.data ?? {};
-    const page = await fetchProductPage(id);
+    let page = await fetchProductPage(id);
+    // المتجر يخنق أحياناً دفعة متتالية: مهلة أطول ثم محاولة أخيرة. الحدّ يمنع
+    // عطلاً عاماً من إطالة المهمّة بلا فائدة.
+    if (!page && slowRetries < 20) {
+      slowRetries++;
+      await sleep(8000);
+      page = await fetchProductPage(id);
+    }
     // الإنجليزية: تفاصيل + صفحة (لأسماء الخيارات وقيمها). فشلها ⇒ نسخة سابقة أو لا شيء
     const detEn = (await getJson(`${API}/products/${id}/details`, 2, H_EN))?.data ?? {};
     const pageEn = await fetchProductPage(id, 'en');
@@ -352,7 +364,7 @@ async function main() {
     const prevP = prevById.get(String(id));
     const options = page?.options ?? prevP?.options ?? [];
     const gallery = page?.images ?? prevP?.images ?? [];
-    if (!page) carried++;
+    if (!page) carried.push(`${id} ${clean(det.name ?? p.name)} — ${pageError.get(id) ?? 'تعذّرت القراءة'}`);
 
     const names = [...cnames];
     const sport = SPORTS.find((s) => names.some((n) => n && n.includes(s))) ?? null;
@@ -437,6 +449,9 @@ async function main() {
   const catalog = {
     version: 4,
     generatedAt: new Date().toISOString(),
+    // نبضة كل ساعتين: مهمّة النشر تتجاهل تغيّر الطابع وحده، فكتالوج ثابت كان
+    // يبدو «قديماً» للرقيب (حدّه ٣ ساعات). لا كل ساعة: كل نشر يُعيد تنزيله للعملاء.
+    heartbeat: Math.floor(Date.now() / 7200e3),
     source: 'storefront-api',
     store: { name: 'ري سبورت', url: SITE, currency: 'SAR' },
     brands: [...new Set(products.map((p) => p.brand))].sort(),
@@ -508,7 +523,7 @@ async function main() {
     + (noOrigin.length ? ` · ⚠ ${noOrigin.length} بلا مصدر (${noOrigin.map((p) => p.id).join(' ')})` : ''));
   const withEn = products.filter((p) => p.en?.name).length;
   console.log(`  إنجليزي: ${withEn}/${products.length} منتجاً مترجَماً · ${brandEnMap.size} ماركات · ${Object.keys(catalog.i18n.en.sports).length} رياضات`);
-  if (carried) console.log(`  ⚠ ${carried} منتجاً تعذّرت صفحته — استُعملت بيانات النسخة السابقة`);
+  if (carried.length) console.log(`  ⚠ ${carried.length} منتجاً تعذّرت صفحته — استُعملت بيانات النسخة السابقة:\n    ${carried.join('\n    ')}`);
 
   const chg = [
     changes.added.length && `+${changes.added.length} جديد`,

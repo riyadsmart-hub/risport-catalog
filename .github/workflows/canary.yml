@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: '22' }
 
       - name: جرّب سلسلة الشراء
@@ -37,7 +37,7 @@ jobs:
 
       - name: تذكرة عند الفشل أو الإلغاء
         if: failure() || cancelled()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('fs');
@@ -59,7 +59,7 @@ jobs:
 
       - name: أغلق التذكرة عند التعافي
         if: success()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const open = await github.rest.issues.listForRepo({
