@@ -1,0 +1,28 @@
+name: المُجدوِل
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'     # يُعيد بدء السلسلة إن انقطعت — الانتظام من scripts/tick.mjs
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: ticker        # Wait timer = 10 دقائق (Settings › Environments)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: اطلب المهام المستحقّة ثم الدورة التالية
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/tick.mjs
