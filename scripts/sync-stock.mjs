@@ -92,15 +92,22 @@ if (failed > catalog.products.length / 3) {
   process.exit(1);
 }
 
+const now = new Date().toISOString();
 const payload = {
-  generatedAt: new Date().toISOString(),
+  generatedAt: now,
+  // نبضة كل ساعة: مهمّة النشر تتجاهل تغيّر الطابع وحده، فبدونها يبدو الملفّ
+  // ميّتاً للرقيب وللتطبيق كلّما ثبت المخزون ساعات
+  heartbeat: now.slice(0, 13),
   checked,
   failed,
   gone,
   out,
 };
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
-fs.writeFileSync(OUT, JSON.stringify(payload));
+// ⚠️ متعدّد الأسطر عمداً: مهمّة النشر (stock.yml) تحذف من الفرق كل سطر فيه
+// `generatedAt`. حين كان الملفّ سطراً واحداً حُذف الفرق كلّه، فلم يُنشر أي
+// مخزون جديد من ٢٣ أغسطس إلى ديسمبر 2026 والمهمّة خضراء.
+fs.writeFileSync(OUT, JSON.stringify(payload, null, 1) + '\n');
 
 const soldCount = Object.values(out).reduce((n, a) => n + a.length, 0);
 console.log(`✓ ${checked} منتجاً · ${soldCount} قيمة نافدة · ${gone.length} منتجاً نفد كلّه · فشل ${failed}`);

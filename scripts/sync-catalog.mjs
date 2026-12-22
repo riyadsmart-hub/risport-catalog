@@ -278,6 +278,7 @@ async function main() {
   const found = new Map();                       // id → { product, cats:Set }
   const listEn = new Map();                      // id → { name, brand } بالإنجليزية (من قوائم التصنيفات)
   const catFails = [];
+  const MAX_PAGES = 60;                          // ٩٠٠ منتج للتصنيف — أكبرها اليوم ١٢ صفحة
   for (const c of cats) {
     // ⚠️ الترقيم **بالمؤشّر** لا برقم الصفحة: الواجهة تتجاهل `page` و`per_page`
     // وتعيد أول ١٥ منتجاً دائماً، ولا تُكمل إلا عبر رابط `cursor.next` الذي
@@ -286,7 +287,14 @@ async function main() {
     // كرة طائرة من أصل ١١ بلا رياضة (الملابس تسبقها في تصنيف «كرة الطائرة»).
     const first = `${API}/products?source=categories&filterable=1&source_value%5B%5D=${c.id}&per_page=100`;
     let url = first;
-    for (let page = 1; url && page <= 20; page++) {
+    const seenUrls = new Set();
+    for (let page = 1; url; page++) {
+      // بلوغ الحدّ أو مؤشّر يدور في حلقة ⇒ ما بعده يضيع بصمت، فنرفض النشر
+      if (page > MAX_PAGES || seenUrls.has(url)) {
+        console.error(`✗ التصنيف «${c.name}» لم تنتهِ صفحاته (${page - 1}) — لا تُنشر بيانات ناقصة`);
+        process.exit(1);
+      }
+      seenUrls.add(url);
       const d = await getJson(url);
       if (d === null) { catFails.push(c.name); break; }
       for (const p of d?.data ?? []) {
@@ -298,7 +306,7 @@ async function main() {
     // النسخة الإنجليزية من نفس القائمة — الماركة بالإنجليزية لا تأتي إلا من هنا (details لا يحملها)
     // ومؤشّرها مستقلّ عن العربي، فتُتابَع على حدة
     let urlEn = first;
-    for (let page = 1; urlEn && page <= 20; page++) {
+    for (let page = 1; urlEn && page <= MAX_PAGES; page++) {
       const dEn = await getJson(urlEn, 2, H_EN);
       for (const p of dEn?.data ?? []) {
         if (!listEn.has(p.id)) listEn.set(p.id, { name: clean(p.name), brand: clean(p.brand?.name) });

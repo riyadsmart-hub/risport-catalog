@@ -37,7 +37,7 @@ async function get(url, init) {
 // (GitHub يوقف الجدولة على المستودعات الخاملة، والتشغيل قد يُلغى).
 const FRESH = [
   { name: 'الكتالوج', url: cfg.catalogUrl, maxHours: 3 },
-  { name: 'المخزون', url: cfg.stockUrl, maxHours: 1 },
+  { name: 'المخزون', url: cfg.stockUrl, maxHours: 2 },
 ];
 for (const f of FRESH) {
   try {
@@ -55,16 +55,26 @@ for (const f of FRESH) {
 let cartId = null;
 try {
   const catalog = JSON.parse(await (await get(cfg.catalogUrl)).text());
-  // اختر صنفاً حيّاً بمقاس متوفّر — أي شيء آخر يُنتج إنذاراً كاذباً
-  const p = catalog.products.find((x) =>
-    x.status !== 'out' && x.price > 0 && x.options?.some((o) => o.values.some((v) => !v.out)));
-  if (!p) throw new Error('لا منتج صالح للاختبار في الكتالوج');
-
-  const options = {};
-  for (const o of p.options) {
-    const v = o.values.find((x) => !x.out);
-    if (v) options[o.id] = Number(v.id);
+  // اختر **تركيبة** فيها مخزون فعلاً (لون + مقاس معاً) من skus المنتج: اختيار كل
+  // قيمة على حدة كان يجمع لوناً ومقاساً متوفّرين وتركيبتهما نافدة، فترفضها سلة
+  // بـ422 ويُطلق الرقيب إنذاراً كاذباً.
+  let p = null, options = {};
+  const candidates = catalog.products.filter((x) => x.status !== 'out' && x.price > 0 && x.options?.length);
+  for (const x of candidates.slice(0, 8)) {
+    const d = JSON.parse(await (await get(`${cfg.api}/products/${x.id}/details?with%5B%5D=skus`)).text())?.data;
+    for (const sku of d?.skus ?? []) {
+      if (!(sku.stock_quantity > 0)) continue;
+      const ids = new Set((sku.related_option_values ?? []).map(String));
+      const picks = x.options.map((o) => [o.id, o.values.find((v) => ids.has(v.id))?.id]);
+      if (picks.every(([, v]) => v)) {
+        p = x;
+        options = Object.fromEntries(picks.map(([o, v]) => [o, Number(v)]));
+        break;
+      }
+    }
+    if (p) break;
   }
+  if (!p) throw new Error('لا تركيبة متوفّرة للاختبار في أول ٨ منتجات');
 
   const txt = await (await get(`${cfg.api}/cart/latest`)).text();
   cartId = txt.match(/"id"\s*:\s*"?(\d{15,})"?/)?.[1];
@@ -79,15 +89,21 @@ try {
   if (!aj?.success) throw new Error(`رفض الإضافة: HTTP ${add.status} ${JSON.stringify(aj?.error?.fields ?? {}).slice(0, 80)}`);
   ok(`أُضيف ${p.name.slice(0, 26)}`);
 
-  // السعر المنشور يجب أن يطابق ما تحسبه سلة
-  const storeTotal = aj?.data?.cart?.total?.amount;
-  if (Number.isFinite(storeTotal) && Math.abs(storeTotal - p.price) >= 1) {
-    fail(`انحراف سعر: الكتالوج ${p.price} · سلة ${storeTotal}`);
-  } else ok(`السعر مطابق (${storeTotal})`);
+  // السعر المنشور يجب أن يطابق ما تحسبه سلة — من المسار نفسه الذي يقرؤه
+  // التطبيق (src/checkout.ts: GET /cart/{id} → cart_total.amount).
+  // ⚠️ كان يقرأ مساراً آخر، وأيّ قيمة غير رقمية كانت تمرّ «مطابقة» — فلم يكن
+  // هذا الفحص قادراً على الفشل أصلاً. المبلغ قد يصل منسّقاً («1,234.00»).
+  const cd = JSON.parse(await (await get(`${cfg.api}/cart/${cartId}`)).text());
+  const cart = Array.isArray(cd?.data) ? cd.data[0] : cd?.data;
+  const amt = cart?.cart_total?.amount;
+  const storeTotal = typeof amt === 'number' ? amt : Number(String(amt ?? '').replace(/,/g, ''));
+  if (amt == null || !Number.isFinite(storeTotal)) fail(`تعذّرت قراءة مجموع سلة (${JSON.stringify(amt)})`);
+  else if (Math.abs(storeTotal - p.price) >= 1) fail(`انحراف سعر: الكتالوج ${p.price} · سلة ${storeTotal}`);
+  else ok(`السعر مطابق (${storeTotal})`);
 
   const st = JSON.parse(await (await get(`${cfg.api}/cart/${cartId}/status?guest_checkout=1`)).text());
   const url = st?.data?.next_step?.url;
-  if (!url || !url.includes('/checkout/')) throw new Error('لم يُرجَع رابط دفع');
+  if (!url || !/\/checkout(-next)?\//.test(url)) throw new Error('لم يُرجَع رابط دفع');
   const page = await get(url);
   if (!page.ok) throw new Error(`صفحة الدفع HTTP ${page.status}`);
   ok('وصلت صفحة الدفع');
