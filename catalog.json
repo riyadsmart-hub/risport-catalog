@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-21T19:14:49.114Z",
+  "generatedAt": "2026-12-22T01:05:10.976Z",
   "source": "storefront-api",
   "store": {
     "name": "ري سبورت",
@@ -3926,7 +3926,7 @@
             {
               "id": "217685449",
               "name": "وردي سولار توربو × رمادي فحمي",
-              "out": false,
+              "out": true,
               "img": "https://cdn.salla.sa/jZjwre/8c2c9a51-8191-4950-9e5f-b2be8d51fb3a-500x375-YPSup3nOYJHHdaEpxuYDoRA8uoI1AGfw4nWRdrpl.jpg"
             },
             {
@@ -3945,7 +3945,7 @@
             {
               "id": "681827275",
               "name": "25.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -3957,19 +3957,19 @@
             {
               "id": "1414863317",
               "name": "26.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "640825558",
               "name": "27.0 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
               "id": "1881098199",
               "name": "27.5 سم",
-              "out": false,
+              "out": true,
               "img": null
             },
             {
@@ -9384,7 +9384,7 @@
             {
               "id": "216723859",
               "name": "47",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
@@ -22060,7 +22060,7 @@
             {
               "id": "1395500859",
               "name": "44",
-              "out": true,
+              "out": false,
               "img": null
             }
           ]
@@ -30651,13 +30651,13 @@
             {
               "id": "459807028",
               "name": "46",
-              "out": true,
+              "out": false,
               "img": null
             },
             {
               "id": "1966422069",
               "name": "47",
-              "out": true,
+              "out": false,
               "img": null
             }
           ]
@@ -34942,7 +34942,7 @@
             {
               "id": "309114871",
               "name": "46",
-              "out": false,
+              "out": true,
               "img": null
             }
           ]
